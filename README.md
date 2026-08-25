@@ -25,7 +25,7 @@
 
 目前主要在做 **AI Agent、知识检索、长期记忆与数字陪伴体验**：从证据可追溯的本地 RAG，到会感知开发状态的桌面宠物，再到 MaiBot / MaiM 开源生态。
 
-**GitHub 用来放代码，[个人网站](https://maple127667.blog/) 才是我的主场。** 完整作品、设计过程与开发文章都整理在那里。
+**GitHub 用来放代码，[个人网站](https://maple127667.blog/) 才是我的主场。** 完整作品、设计想法与开发文章都整理在那里。
 
 ```python
 maple = {
@@ -37,8 +37,6 @@ maple = {
 ```
 
 ## Code highlights
-
-这里是几段代码侧的预览。想看完整的作品呈现与故事，请从 **[maple127667.blog →](https://maple127667.blog/)** 进入。
 
 ### [Search Agent V4 →](https://github.com/Maple127667/search_agent)
 
