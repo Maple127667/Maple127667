@@ -1,15 +1,22 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img src="./assets/header-light.svg" width="100%" alt="Maple_枫溪 — AI agents, digital companions and creative tools">
-  </picture>
+  <a href="https://maple127667.blog/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+      <img src="./assets/header-light.svg" width="100%" alt="Maple_枫溪 — visit my personal website">
+    </picture>
+  </a>
 </div>
 
+<h3 align="center">作品、文章与正在发生的想法，都在我的个人网站。</h3>
+
 <p align="center">
-  <a href="https://maple127667.blog"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=safari&logoColor=white"></a>
-  <a href="https://maple127667.blog/blog/"><img alt="Blog" src="https://img.shields.io/badge/Blog-7C3AED?style=flat-square&logo=readme&logoColor=white"></a>
-  <a href="https://github.com/Maple127667?tab=repositories"><img alt="Projects" src="https://img.shields.io/badge/Projects-111827?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://maple127667.blog/"><img alt="Enter my website" src="https://img.shields.io/badge/ENTER_MY_WEBSITE-maple127667.blog-2563EB?style=for-the-badge&logo=safari&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://maple127667.blog/blog/"><img alt="Read the blog" src="https://img.shields.io/badge/Read_the_Blog-7C3AED?style=flat-square&logo=readme&logoColor=white"></a>
+  <a href="https://github.com/Maple127667?tab=repositories"><img alt="Browse GitHub projects" src="https://img.shields.io/badge/Browse_the_Code-111827?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
 ## Hi, I'm Maple 👋
@@ -18,15 +25,20 @@
 
 目前主要在做 **AI Agent、知识检索、长期记忆与数字陪伴体验**：从证据可追溯的本地 RAG，到会感知开发状态的桌面宠物，再到 MaiBot / MaiM 开源生态。
 
+**GitHub 用来放代码，[个人网站](https://maple127667.blog/) 才是我的主场。** 完整作品、设计过程与开发文章都整理在那里。
+
 ```python
 maple = {
+    "home": "https://maple127667.blog/",
     "focus": ["AI Agents", "RAG & Memory", "Digital Companions"],
     "craft": ["Python", "TypeScript", "React", "SQLite"],
     "motto": "No music, no life. ♪",
 }
 ```
 
-## Selected work
+## Code highlights
+
+这里是几段代码侧的预览。想看完整的作品呈现与故事，请从 **[maple127667.blog →](https://maple127667.blog/)** 进入。
 
 ### [Search Agent V4 →](https://github.com/Maple127667/search_agent)
 
@@ -65,11 +77,13 @@ React、Vite 与 Three.js 构建的个人站；首页是一套实时随机三体
   <img alt="Git" src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F97316">
 </p>
 
-## Notes from the journey
+## Continue on my website
 
-我会在博客记录开发过程、踩坑笔记，以及关于 Agent 与工具设计的想法。
+如果你想完整了解我在做什么，网站是最好的入口；博客里也会持续记录开发过程、踩坑笔记，以及关于 Agent 与工具设计的想法。
 
-**[进入个人站 →](https://maple127667.blog)** · **[阅读博客 →](https://maple127667.blog/blog/)**
+### **[浏览完整作品集 →](https://maple127667.blog/)**
+
+**[进入个人站](https://maple127667.blog/)** · **[阅读博客](https://maple127667.blog/blog/)**
 
 ---
 
