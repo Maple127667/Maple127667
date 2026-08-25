@@ -1,0 +1,52 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="20" x2="1130" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FBFF"/>
+      <stop offset="0.48" stop-color="#F5F3FF"/>
+      <stop offset="1" stop-color="#FFF3F6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="70" y1="68" x2="1045" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0284C7"/>
+      <stop offset="0.52" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#E84A70"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(944 162) rotate(143.8) scale(307 242)">
+      <stop stop-color="#C4B5FD" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#475569" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="358" rx="30" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="30" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="30" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="30" stroke="#64748B" stroke-opacity="0.16" stroke-width="2"/>
+
+  <circle cx="930" cy="174" r="112" stroke="#7C3AED" stroke-opacity="0.14"/>
+  <circle cx="930" cy="174" r="151" stroke="#0284C7" stroke-opacity="0.09"/>
+  <ellipse cx="930" cy="174" rx="190" ry="64" transform="rotate(-18 930 174)" stroke="url(#accent)" stroke-opacity="0.23"/>
+  <circle cx="1087" cy="122" r="5" fill="#0284C7"/>
+  <circle cx="1087" cy="122" r="15" fill="#0284C7" fill-opacity="0.13" filter="url(#blur)"/>
+  <circle cx="773" cy="224" r="4" fill="#E84A70"/>
+
+  <path d="M936 62L959 113L1008 94L990 145L1045 155L997 185L1024 230L967 215L950 292L933 215L876 230L903 185L855 155L910 145L892 94L941 113L936 62Z" fill="url(#accent)" fill-opacity="0.09" stroke="url(#accent)" stroke-opacity="0.68" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M950 212V296" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M905 146L950 185L997 146M903 185L950 202L999 184" stroke="url(#accent)" stroke-opacity="0.36" stroke-width="1.5" stroke-linecap="round"/>
+
+  <rect x="72" y="63" width="202" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.62" stroke="#475569" stroke-opacity="0.12"/>
+  <circle cx="92" cy="79" r="4" fill="#0284C7"/>
+  <text x="105" y="84" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2">CREATIVE DEVELOPER</text>
+
+  <text x="70" y="168" fill="#111827" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Maple_枫溪</text>
+  <text x="73" y="211" fill="#6D28D9" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">AI agents · digital companions · creative tools</text>
+  <text x="73" y="251" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-style="italic">“No music, no life.”</text>
+
+  <path d="M72 303C111 303 111 285 150 285C189 285 189 315 228 315C267 315 267 291 306 291C345 291 345 306 384 306C423 306 423 297 462 297C501 297 501 310 540 310C579 310 579 300 618 300" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="618" cy="300" r="4" fill="#E84A70"/>
+</svg>
+
